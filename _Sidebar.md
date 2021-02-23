@@ -1,5 +1,5 @@
 ##  **Start Here!**
-[Home]
+[Home](https://github.com/WSU-4110/WarriorSocial/wiki)
 ## **Sprint Plans**
 
 ## **Sprint Retrospectives**
