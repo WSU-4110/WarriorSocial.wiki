@@ -10,5 +10,7 @@ Assignment 4 Section 3 - 5 For Saturday
 
 * [Link to Draw.io](https://app.diagrams.net/#G1WnHfXuc2nCTLCZ9mIDIWiVS2JFBzhd9L)
 
+Presentation Demo on Thursday!
+
 ## Next Meeting:
 Thursday before Lab **(3/4/21) 5:15PM** Discord
