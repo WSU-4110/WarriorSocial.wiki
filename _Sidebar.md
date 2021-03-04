@@ -4,7 +4,7 @@
 * [Sprint 1](https://github.com/WSU-4110/WarriorSocial/wiki/Sprint-1)
 * [Sprint 2](https://github.com/WSU-4110/WarriorSocial/wiki/Sprint-2)
 ## **Sprint Retrospectives**
-
+* [Sprint 1](https://github.com/WSU-4110/WarriorSocial/wiki/Sprint-1)
 ## **Meeting Minutes**
 * [Meeting Minutes (2/15/21) 7:30 PM](https://github.com/WSU-4110/WarriorSocial/wiki/Meeting-Minutes-(2-15-21)-7:30-PM)
 * [Meeting Minutes (2/17/21) 7:30 PM](https://github.com/WSU-4110/WarriorSocial/wiki/Meeting-Minutes-(2-17-21)-7:30-PM)
