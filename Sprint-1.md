@@ -1,11 +1,20 @@
-# Sprint 1 Planning Report
-In our first Sprint, our group will focus on getting our UI for our application working before functionality. Getting tabs to work, sorting out navigation, etc. We tasked out 6 functional requirements to Chloe (Front-End), Sherin (Front-End), and Samia (“Full-Stack”) with the goal being the UI (design and layout).
+# Sprint Retrospective Meeting:
 
-- FR2 - User Login
-- FR5 - Home Page
-- FR6 - Calendar
-- FR7 - Student Org Profiles
-- FR9 - Discussion Forum
-- FR11 - User Preferences/Settings
+**What is working:**
 
-For this first Sprint, due to a lack of experience working with databases, our back-end team will focus on researching different database systems (MySQL vs Firebase vs SQLite) and decide on the best choice for our application.
+		Meetings often and meeting minutes
+		GitHub’s Project Page Creation
+		Creating separate branches for each developer
+		Pull Requests and Reviewal
+  
+**What did not work:**
+
+		Microsoft Teams and Integration with ScrumGenius (App)
+		Hardware issues (Emulators not working)
+**Issues Faced and Handled:**
+
+		Figured out Github Integration with Android Studio
+		Trouble with Fragments in Android Studio
+			Had a learning curve
+		Pushing and Pulling with GitHub
+		Commenting code
