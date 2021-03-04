@@ -1,4 +1,3 @@
-# Sprint 1 Planning Report
 In our first Sprint, our group will focus on getting our UI for our application working before functionality. Getting tabs to work, sorting out navigation, etc. We tasked out 6 functional requirements to Chloe (Front-End), Sherin (Front-End), and Samia (“Full-Stack”) with the goal being the UI (design and layout).
 
 - FR2 - User Login
