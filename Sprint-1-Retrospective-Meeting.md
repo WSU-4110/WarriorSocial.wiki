@@ -13,6 +13,5 @@
 
 		Figured out Github Integration with Android Studio
 		Trouble with Fragments in Android Studio
-			Had a learning curve
 		Pushing and Pulling with GitHub
 		Commenting code
