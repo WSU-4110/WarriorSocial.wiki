@@ -2,7 +2,7 @@
 Assignment 4 Sections 1 - 5
 
 ## TODO:
-Revise/Look over Assignment 4
+Revise/Look over Assignment 4 (Richard)
 
 * [Link to Assignment 4 Document](https://docs.google.com/document/d/1qDlUgSa1-K6XnZqSOrsOVvPdFHFr1qalSrjE47Upw4o/edit?usp=sharing)
 
