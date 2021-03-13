@@ -1,0 +1,16 @@
+*What is working:
+ - Meetings have been able to help us stay on track.
+ - Separate branches for each developer. 
+ - Pushing to the dev branch.
+ - Stylistic choices for the UI.
+ - Project Assignments contribute to the overall understanding of the project
+
+*What did not work:
+ - Github issues regarding merging with branches and Android Studio.
+ - Do not pull from anyone else's branch, only check out their branch and then pull
+
+*Issues Faced and Handled:
+ - Working with fragments.
+ - Trouble with navigation within Android Studio.
+ - Getting things done on time given other classes were overwhelming.
+ - Proper communication with group members about roadblocks. Created a Help text channel on Discord to tackle this issue.
