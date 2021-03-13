@@ -5,6 +5,7 @@
 * [Sprint 2](https://github.com/WSU-4110/WarriorSocial/wiki/Sprint-2-Planning-Report)
 ## **Sprint Retrospectives**
 * [Sprint 1](https://github.com/WSU-4110/WarriorSocial/wiki/Sprint-1-Retrospective-Meeting)
+* [Sprint 2](https://github.com/WSU-4110/WarriorSocial/wiki/Sprint-2-Retrospective-Meeting)
 ## **Meeting Minutes**
 * [Meeting Minutes (1/23/21) 11:00 AM](https://github.com/WSU-4110/WarriorSocial/wiki/Meeting-Minutes-(1-23-21)-11:00-AM)
 * [Meeting Minutes (1/30/21) 11:00 AM](https://github.com/WSU-4110/WarriorSocial/wiki/Meeting-Minutes-(1-30-21)-11:00-AM)
