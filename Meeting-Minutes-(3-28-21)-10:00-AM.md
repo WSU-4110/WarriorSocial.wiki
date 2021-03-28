@@ -10,7 +10,7 @@ Assignment 5 Design - USE FUNCTIONAL STORIES PICKED FROM OTHER ASSIGNMENT
 
 Make sure to create a new branch before starting the assignment!
 
-The plan is to continue working on assigned tasks and have something concrete by Thursday.
+The plan is to continue working on assigned tasks and have something concrete by **Thursday**.
 
 For a decent database reference: [https://github.com/firebase/quickstart-android](https://github.com/firebase/quickstart-android)
 
