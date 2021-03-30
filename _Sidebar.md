@@ -24,3 +24,4 @@
 * [Meeting-Minutes (3/10/21) 7:30 PM](https://github.com/WSU-4110/WarriorSocial/wiki/Meeting-Minutes-(3-10-21)-7:30-PM)
 * [Meeting-Minutes (3/13/21) 11:00 AM](https://github.com/WSU-4110/WarriorSocial/wiki/Meeting-Minutes-(3-13-21)-11:00-AM)
 * [Meeting-Minutes (3/28/21) 10:00 AM](https://github.com/WSU-4110/WarriorSocial/wiki/Meeting-Minutes-(3-28-21)-10:00-AM)
+* [Meeting-Minutes (3/29/21) 7:30 PM](https://github.com/WSU-4110/WarriorSocial/wiki/Meeting-Minutes-(3-29-21)-7:30-PM)
